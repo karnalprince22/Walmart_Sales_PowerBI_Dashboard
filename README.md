@@ -45,7 +45,7 @@ Key Business Insights
 
 Dashboard Preview
 
-![Dashboard](Images/Dashboard.png)
+[Dashboard](Dashboard.png)
 
 Project Files
 
